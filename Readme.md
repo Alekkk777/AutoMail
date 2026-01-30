@@ -1,20 +1,28 @@
 # AutoMail
 
-AutoMail è un progetto per l'invio automatico di email personalizzate a una lista di destinatari. Utilizza modelli per il soggetto e il corpo dell'email, insieme a firme personalizzate.
+AutoMail is a project designed for the automated delivery of personalized emails to a recipient list. It utilizes templates for the email subject and body, along with custom signatures.
 
-## Struttura del Progetto
-- **src/**: Contiene il codice sorgente dell'applicazione.
-- **resources/**: Include file di risorse come modelli di email e firme.
-- **requirements.txt**: Elenco delle dipendenze necessarie per il progetto.
+## Project Structure
+- **src/**: Contains the application source code.
+- **resources/**: Includes resource files such as email templates and signatures.
+- **requirements.txt**: A list of the dependencies required for the project.
 
-## Funzionalità
-- Invio di email in massa.
-- Personalizzazione del contenuto delle email.
-- Gestione degli errori durante l'invio.
+## Features
+- Mass email dispatch
+- Content personalization for each recipient.
+- Error handling during the sending process.
 
-## Installazione
-1. Clona il repository.
-2. Installa le dipendenze con `pip install -r requirements.txt`.
+## Installation
 
-## Utilizzo
-Esegui `main.py` per avviare il processo di invio delle email.
+A Python script for mass-sending personalized emails with attachments and HTML signatures, built using Hexagonal Architecture.
+
+## Setup
+1. Clone the repository.
+2. Create a virtual environment: "python -m venv venv"
+3. Install the dependencies: "pip install -r requirements.txt"
+4. Copy the ".env.example" file to ".env" and enter your credentials
+
+
+
+## Usage
+Run main.py to start the email delivery process.

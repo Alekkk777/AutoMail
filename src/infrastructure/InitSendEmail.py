@@ -4,15 +4,18 @@ from src.application.services import EmailService
 from src.infrastructure.adapters.ReadCsv import CSVRecipientAdapter
 from src.infrastructure.adapters.SendEmail import EmailAdapter
 from src.infrastructure.adapters.ReadTxt import TxtTemplateAdapter
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
 
 def run_app():
     csv_reader = CSVRecipientAdapter()
     email_sender = EmailAdapter(
-        smtp_server="smtps.aruba.it",
-        smtp_port=465,
-        username="info@unicu.it",
-        password="unicU2025?"
+        smtp_server=os.getenv("SMTP_SERVER"),
+        smtp_port=int(os.getenv("SMTP_PORT")),
+        username=os.getenv("SMTP_USERNAME"),
+        password=os.getenv("SMTP_PASSWORD")
     )
 
     template_reader = TxtTemplateAdapter()
