@@ -1,0 +1,14 @@
+# Ambiente Virtuale
+venv/
+.venv/
+env/
+
+# Credenziali (FONDAMENTALE)
+.env
+
+# Cache di Python
+__pycache__/
+*.py[cod]
+
+# File di sistema e dati sensibili
+.DS_Store

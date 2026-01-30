@@ -1,0 +1,2 @@
+Buongiorno {name} {surname},
+ti scriviamo perché {company_name} ha attirato la nostra attenzione.

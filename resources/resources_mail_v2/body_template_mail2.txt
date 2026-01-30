@@ -1,0 +1,6 @@
+Ciao {nome},
+abbiamo analizzato i dati di {societa} e sono pronti.
+In allegato trovi il PDF con i dettagli della tua analisi specifica.
+
+Cordiali saluti,
+Il Team Tech
